@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-A high-performance, cloud-native messaging system for microservices, IoT, and edge computing. Provides pub-sub, request-reply, and queue-based messaging patterns with at-most-once and at-least-once delivery guarantees.
+NATS is a high‑performance, lightweight, open‑source messaging system designed for modern distributed applications. It supports pub/sub, request/reply, and streaming with persistence via JetStream, all through a single binary with minimal resource usage and sub‑millisecond latency. NATS thrives in cloud‑native, edge, and IoT environments, offering scalable, resilient communication across services, devices, and regions. The platform includes a rich client ecosystem, robust security features, and a vibrant community, making it suitable for building resilient, decoupled systems at any scale.
 
 **Areas:** NATS · Cloud-Native · IoT · Message Broker · Microservices · Pub/Sub · Real-Time
 
@@ -114,13 +114,24 @@ Individual events and webhooks the provider emits.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Nats Agentic Access](https://apis.io/agentic-access/nats/nats-agentic-access/)
+- [NATS Agentic Access](https://apis.io/agentic-access/nats/nats-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (6)
 
 The data models the API reads and writes.
 
+- [Connz](https://apis.io/schemas/nats/nats-connz/)
+- [Jsz](https://apis.io/schemas/nats/nats-jsz/)
+- [Routez](https://apis.io/schemas/nats/nats-routez/)
 - [NATS JetStream Stream Configuration](https://apis.io/schemas/nats/nats-stream-config/)
+- [Subsz](https://apis.io/schemas/nats/nats-subsz/)
+- [Varz](https://apis.io/schemas/nats/nats-varz/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nats Context](https://apis.io/jsonld/nats/nats-context/)
 
 #### Collections (12)
 
@@ -139,36 +150,38 @@ Postman and Open Collection request collections.
 - [NATS Monitoring HTTP Accounts Server API](https://apis.io/collections/nats/open-nats-server-api/)
 - [NATS Monitoring HTTP Accounts Subscriptions API](https://apis.io/collections/nats/open-nats-subscriptions-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [NATS — asyncapi rules](https://apis.io/rules/nats/nats-asyncapi-spectral-rules/)
 - [NATS — jsonschema rules](https://apis.io/rules/nats/nats-jsonschema-spectral-rules/)
+- [NATS API Rules](https://apis.io/rules/nats/nats-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Nats Domain Security](https://apis.io/security/nats/nats-domain-security/)
+- [NATS Authentication](https://apis.io/security/nats/nats-authentication/)
+- [NATS Domain Security](https://apis.io/security/nats/nats-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Nats Plans Pricing](https://apis.io/plans/nats/nats-plans-pricing/)
+- [NATS Plans Pricing](https://apis.io/plans/nats/nats-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Nats Rate Limits](https://apis.io/rate-limits/nats/nats-rate-limits/)
+- [NATS Rate Limits](https://apis.io/rate-limits/nats/nats-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Nats Finops](https://apis.io/finops/nats/nats-finops/)
+- [NATS Finops](https://apis.io/finops/nats/nats-finops/)
 
 ## Where to find this API
 
@@ -185,18 +198,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 54.5 |
+| Contract quality | 57.4 |
 | Contract governance | 13.6 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 18.4 |
+| Access clarity | 25.5 |
 
-**Agent readiness 20.5** — agent-aware
+**Agent readiness 23.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,18 +222,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nats/](https://apis.io/providers/nats/).
 
