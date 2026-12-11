@@ -190,6 +190,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://nats.io)
 - [Documentation](https://docs.nats.io)
 - [Getting started](https://docs.nats.io/running-a-nats-service/introduction/installation)
+- [API reference](https://docs.nats.io/reference/reference-protocols/nats_api_reference)
 - [Support](https://nats.io/support/)
 - [Changelog](https://github.com/nats-io/nats-server/releases)
 - [Blog](https://nats.io/blog/)
